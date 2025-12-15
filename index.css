@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: #39297b;
+    color: #fff;
+    font-family: "Epunda Slab", serif;
+}
+#container{
+    width: 100%;
+}
+#container > article{
+    width: 80%;
+    height: inherit;
+    margin: 0 auto;
+}
+#container > article > h1{
+    text-align: center;
+    font-size: 45px;
+    margin: 100px auto 50px;
+}
+form{
+    width: 90%;
+    max-width: 600px;
+    height: 80px;
+    margin: auto;
+    background-color: #434343;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+form input{
+    flex-grow: 1;
+    height: 100%;
+    border: 0px;
+    outline: 0px;
+    background-color: transparent;
+    color: #fff;
+    font-size: 18px;
+    padding: 0px 20px;
+}
+form button{
+    padding: 0px 40px;
+    height: 100%;
+    background-color: #ff3929;
+    border: none;
+    font-size: 18px;
+    border-radius: 0px 8px 8px 0px;
+    cursor: pointer;
+}
+::placeholder{
+    color: #dcdcdc;
+    font-size: 18px;
+}
+#show_more_btn{
+    display: block;
+    background-color: #ff3929;
+    color: #fff;
+    border: 0px;
+    padding: 10px 15px;
+    border-radius: 4px;
+    margin: 60px auto;
+    cursor: pointer;
+}
+#search_results{
+    width: 80%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-gap: 30px;
+    margin: 50px auto 50px;
+}
+#search_results img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.showBtn{
+    display: none;
+}
